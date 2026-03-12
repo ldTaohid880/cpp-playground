@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Even and Odd Counter/Even and Odd Counter.vcxproj" />
+  <Project Path="Reverse Array Using Function/Reverse Array Using Function.vcxproj" />
+  <Project Path="Second Largest Number/Second Largest Number.vcxproj" />
+</Solution>
