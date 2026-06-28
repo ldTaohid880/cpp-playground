@@ -3,7 +3,10 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Even and Odd Counter/Even and Odd Counter.vcxproj" />
-  <Project Path="Reverse Array Using Function/Reverse Array Using Function.vcxproj" />
-  <Project Path="Second Largest Number/Second Largest Number.vcxproj" />
+  <Project Path="dsaStack/dsaStack.vcxproj" Id="e557c33f-f1f4-4e47-8ea6-937f5d10eb41" />
+  <Project Path="Even and Odd Counter/Even and Odd Counter.vcxproj" Id="387aa934-4307-4d2e-ac52-f861e93de98d" />
+  <Project Path="InfixToPostFix/InfixToPostFix.vcxproj" Id="e926a4c0-50d5-461a-a2cc-62456c677066" />
+  <Project Path="postfixEvaluation/postfixEvaluation.vcxproj" Id="6bcd701c-b660-4a30-af61-7629a2b73105" />
+  <Project Path="Reverse Array Using Function/Reverse Array Using Function.vcxproj" Id="311e9a4d-8264-4e2d-8125-4d111b876533" />
+  <Project Path="Second Largest Number/Second Largest Number.vcxproj" Id="ff3e66e1-7025-41de-a8fa-5661e6c9fa88" />
 </Solution>
